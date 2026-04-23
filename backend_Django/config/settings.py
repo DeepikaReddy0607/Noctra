@@ -35,7 +35,7 @@ ALLOWED_HOSTS = [
     "10.45.98.157",
     "10.28.237.157",
     "172.50.13.23",
-    '*'
+    "uniniquitous-overfranchised-ileana.ngrok-free.dev",
 ]
 AUTH_USER_MODEL = 'accounts.User'
 
@@ -56,6 +56,7 @@ INSTALLED_APPS = [
     'attendance',
     'hostel',
     'core_management',
+    'mess',
 ]
 
 MIDDLEWARE = [
@@ -71,6 +72,9 @@ MIDDLEWARE = [
 
 ROOT_URLCONF = 'config.urls'
 
+CSRF_TRUSTED_ORIGINS = [
+    "https://uniniquitous-overfranchised-ileana.ngrok-free.dev",
+]
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',

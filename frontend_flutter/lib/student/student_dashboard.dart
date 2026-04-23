@@ -16,6 +16,8 @@ import 'my_permissions_screen.dart';
 
 import 'help_screen.dart';
 import 'package:smart_night_attendance/main.dart';
+import '../screens/mess_menu_screen.dart';
+
 class StudentDashboard extends StatefulWidget {
   const StudentDashboard({super.key});
 
@@ -474,7 +476,18 @@ class _StudentDashboardState extends State<StudentDashboard> {
                           );
                         },
                       ),
-
+                      ActionCard(
+                        icon: Icons.restaurant_menu,
+                        title: "Mess Menu",
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (_) => MessMenuScreen(),
+                            ),
+                          );
+                        },
+                      ),
                       ActionCard(
                         icon: Icons.help_outline,
                         title: "Help",

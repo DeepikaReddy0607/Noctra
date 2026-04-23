@@ -29,6 +29,12 @@ class _StarFieldState extends State<StarField>
   }
 
   @override
+  void dispose() {
+    controller.dispose();   // ✅ FIX: properly dispose controller
+    super.dispose();        // ✅ must come AFTER
+  }
+
+  @override
   Widget build(BuildContext context) {
     return AnimatedBuilder(
       animation: controller,
